@@ -1,21 +1,21 @@
 team_ranking,team_code,team_tv_codes,team_name,team_image_url,games_played,effective_field_goal_percentage,true_shooting_percentage,offensive_rebounds_percentage,defensive_rebounds_percentage,rebounds_percentage,assists_to_turnovers_ratio,assists_ratio,turnovers_ratio,two_point_rate,three_point_rate,free_throws_rate,points_from_two_pointers_percentage,points_from_three_pointers_percentage,points_from_free_throws_percentage
-1,BAS,KBA,Baskonia Vitoria-Gasteiz,https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png,15,51.8%,55.7%,32.2%,68.6%,49.7%,1.4,18.3%,13.5%,58.8%,41.2%,31.5%,52.1%,29.6%,18.3%
-2,BES,BJK,Besiktas Istanbul,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png,14,55%,58.2%,29.5%,68.4%,48.2%,1.6,18.5%,11.7%,56.1%,43.9%,25.6%,46%,38.9%,15.1%
+1,BES,BJK,Besiktas Istanbul,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png,15,54.2%,57.6%,29.5%,68.5%,48.1%,1.5,18.4%,12%,55.2%,44.8%,26.5%,45.1%,39.1%,15.8%
+2,BAS,KBA,Baskonia Vitoria-Gasteiz,https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png,15,51.8%,55.7%,32.2%,68.6%,49.7%,1.4,18.3%,13.5%,58.8%,41.2%,31.5%,52.1%,29.6%,18.3%
 3,PAR,PAR,Partizan Mozzart Bet Belgrade,https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png,15,51.4%,55%,28.4%,68%,48%,1.8,18.8%,10.5%,62.9%,37.1%,31.1%,54.4%,27.7%,17.9%
 4,MIL,MIL,Armani Olimpia Milan,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png,15,52.2%,57.1%,32.6%,66.8%,49%,1.4,18.1%,13%,56.7%,43.3%,30.6%,46.6%,34.1%,19.3%
 5,TEL,MTA,Maccabi Rapyd Tel Aviv,https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png,15,54%,57.5%,32.4%,68%,49.8%,1.3,17.2%,13.4%,58.1%,41.9%,25.5%,51.5%,33%,15.6%
 6,RED,CZV,Crvena Zvezda Meridianbet Belgrade,https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png,15,53.7%,57.3%,31.8%,63.9%,48.3%,1.5,18.7%,12.4%,57.5%,42.5%,27.1%,47.9%,35.8%,16.3%
-7,BAR,BAR,FC Barcelona,https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png,15,56%,58.8%,34.4%,68.2%,50.9%,1.2,16.2%,13%,56.7%,43.3%,26.7%,48%,37.3%,14.7%
-8,ASV,ASV,LDLC ASVEL Villeurbanne,https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png,14,56.9%,60.3%,28.7%,60.9%,44.6%,1.5,19.7%,13.1%,58.5%,41.5%,30.2%,46.6%,36.7%,16.7%
+7,ASV,ASV,LDLC ASVEL Villeurbanne,https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png,15,57.2%,60.5%,28.2%,61.8%,44.8%,1.5,19.7%,13.3%,57.9%,42.1%,29.3%,46.6%,37.2%,16.2%
+8,BAR,BAR,FC Barcelona,https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png,15,56%,58.8%,34.4%,68.2%,50.9%,1.2,16.2%,13%,56.7%,43.3%,26.7%,48%,37.3%,14.7%
 9,MUN,BAY,FC Bayern Munich,https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png,15,55.9%,59.8%,32.2%,66%,49%,1.4,18.7%,13%,60.6%,39.4%,30.4%,50.1%,32.4%,17.5%
 10,ULK,FBT,Fenerbahce Istanbul,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png,15,54.5%,58.8%,33.9%,68.2%,51.8%,1.3,17%,13.3%,55.6%,44.4%,30.3%,47.5%,34.4%,18.1%
 11,VIR,VIR,Virtus Bologna,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png,15,51.4%,56%,36%,64.8%,50.6%,1.4,16.3%,11.6%,58.1%,41.9%,33.6%,48.1%,31.9%,20%
 12,PRS,PBB,Paris Basketball,https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png,15,54.7%,57.4%,34.6%,63.1%,48.5%,1.5,17.6%,11.8%,53.3%,46.7%,23.5%,48.3%,38.1%,13.6%
-13,DUB,DUB,Dubai Basketball,https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png,14,53.2%,58%,35.3%,69%,52.6%,1.6,17.6%,11.3%,62.6%,37.4%,35%,51.1%,28.4%,20.5%
-14,ZAL,ZAL,Zalgiris Kaunas,https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png,14,53.7%,57.8%,34.9%,72.7%,53.6%,1.5,17.8%,12%,61.6%,38.4%,29.9%,47.5%,34.6%,17.9%
-15,IST,EFS,Anadolu Efes Istanbul,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png,15,53.5%,58.3%,29%,69.1%,49.4%,1.6,19.4%,12%,61%,39%,31.1%,49.6%,31%,19.4%
-16,PAN,PAO,Panathinaikos AKTOR Athens,https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png,14,55.2%,59.2%,34.4%,68%,52%,1.4,17.8%,13.1%,56.5%,43.5%,35.4%,47.1%,33.7%,19.2%
+13,PAN,PAO,Panathinaikos AKTOR Athens,https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png,15,55.1%,59.2%,34.1%,68.3%,52.1%,1.3,17.5%,13.3%,57.2%,42.8%,36.3%,47%,33.4%,19.7%
+14,IST,EFS,Anadolu Efes Istanbul,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png,15,53.5%,58.3%,29%,69.1%,49.4%,1.6,19.4%,12%,61%,39%,31.1%,49.6%,31%,19.4%
+15,ZAL,ZAL,Zalgiris Kaunas,https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png,15,53.4%,57.7%,34.8%,72.2%,53.3%,1.5,17.9%,11.7%,62%,38%,30.2%,47.5%,34.2%,18.3%
+16,DUB,DUB,Dubai Basketball,https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png,15,53.8%,58.5%,35.2%,68.9%,52.5%,1.7,18.1%,10.8%,63.1%,36.9%,34.3%,51.1%,28.8%,20.1%
 17,HTA,HTA,Hapoel Tel Aviv,https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png,15,56.7%,60.8%,26.4%,68%,48.2%,1.5,16.8%,11.1%,60.4%,39.6%,32.1%,49.4%,32.3%,18.3%
 18,PAM,VBC,Valencia Basket,https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHL/bc3e00b2-fea4-40be-a7ec-1e633129bde3.png,15,53.9%,57%,36.5%,69%,51.8%,1.7,17%,9.7%,60.2%,39.8%,26.6%,49.5%,35.2%,15.3%
-19,OLY,OLY,Olympiacos Piraeus,https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png,14,56.5%,60%,35.9%,66.1%,51.4%,1.6,18.9%,11.9%,59.7%,40.3%,29.3%,53.1%,30.3%,16.6%
+19,OLY,OLY,Olympiacos Piraeus,https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png,15,57.1%,60.4%,35.2%,66.9%,51.4%,1.6,19.3%,11.7%,59.9%,40.1%,30.3%,53%,30.4%,16.7%
 20,MAD,RMB,Real Madrid,https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png,15,57.3%,61.9%,33.9%,69.5%,52.2%,1.5,18%,11.9%,53.8%,46.2%,32.8%,42%,38.9%,19.2%
